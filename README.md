@@ -1,50 +1,40 @@
-# React + TypeScript + Vite
+# 🚗 Red Social de Venta de Autos - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend para la **red social de venta de autos**, desarrollado con **React** y estilizado con **Tailwind CSS
+**, que consume la API del backend para ofrecer una experiencia interactiva a los usuarios.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Descripción
 
-## Expanding the ESLint configuration
+Este frontend permite a los usuarios:
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+- **Crear y gestionar su perfil**: registrarse, iniciar sesión y actualizar su información personal.  
+- **Publicar autos en venta**: agregar detalles del auto, imágenes y descripciones.  
+- **Gestionar publicaciones**: editar o eliminar sus propias publicaciones de autos.  
+- **Explorar autos disponibles**: buscar, filtrar y ver autos publicados por otros usuarios.  
+- **Interacción con el backend**: todas las operaciones se realizan consumiendo la API del backend previamente desarrollado.  
 
-- Configure the top-level `parserOptions` property like this:
+El objetivo principal es ofrecer una **experiencia de usuario fluida y atractiva**, conectando de manera segura con el backend y mostrando la información de manera clara y ordenada.
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
+---
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+## 🛠 Tecnologías utilizadas
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
+| Tecnología       | Uso principal                                    |
+|-----------------|------------------------------------------------|
+| **React**       | Framework principal para desarrollo del frontend |
+| **Tailwind CSS** | Estilos y diseño responsivo                     |
+| **API REST**     | Comunicación con el backend de la red social de autos |
 
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
-```
+---
+
+## ⚙️ Funcionalidades principales
+
+- **CRUD de perfil de usuario**: registro, login y actualización de datos.  
+- **CRUD de publicaciones de autos**: agregar, editar y eliminar publicaciones propias.  
+- **Exploración de autos**: búsqueda y filtrado de autos disponibles.  
+- **Consumo de API REST**: todas las acciones se comunican con el backend para mantener datos sincronizados.  
+- **Diseño responsivo**: interfaz atractiva y funcional en móviles y escritorio.
+
+---
